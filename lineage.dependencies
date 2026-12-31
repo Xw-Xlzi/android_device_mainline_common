@@ -1,14 +1,17 @@
 [
   {
     "repository": "android_external_linux-firmware-mainline",
-    "target_path": "external/linux-firmware-mainline"
+    "target_path": "external/linux-firmware-mainline",
+    "branch": "lineage-20"
   },
   {
     "repository": "android_external_mesa",
-    "target_path": "external/mesa"
+    "target_path": "external/mesa",
+    "branch": "lineage-20"
   },
   {
     "repository": "android_hardware_mainline",
-    "target_path": "hardware/mainline"
+    "target_path": "hardware/mainline",
+    "branch": "lineage-20"
   }
 ]

@@ -28,7 +28,7 @@ endif
 # Audio - utilities
 PRODUCT_PACKAGES_DEBUG += \
     tinycap2 \
-    tinymix2 \
+
     tinypcminfo2 \
     tinyplay2
 
@@ -78,8 +78,6 @@ DEVICE_PACKAGE_OVERLAYS += \
 endif
 
 # Page size
-PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 16384
-PRODUCT_NO_BIONIC_PAGE_SIZE_MACRO := true
 
 # Permissions
 PRODUCT_COPY_FILES += \
