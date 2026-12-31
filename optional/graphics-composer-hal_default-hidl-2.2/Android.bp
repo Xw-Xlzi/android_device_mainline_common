@@ -7,6 +7,6 @@ prebuilt_etc {
     name: "manifest_mainline_common_graphics-composer-hal_default-hidl-2.2.xml",
     src: "manifest_mainline_common_graphics-composer-hal_default-hidl-2.2.xml",
     filename_from_src: true,
-    sub_dir: "vintf",
+    sub_dir: "vintf/manifest",
     vendor: true,
 }

@@ -7,6 +7,6 @@ prebuilt_etc {
     name: "manifest_mainline_common_audio-hal_tinyhal.xml",
     src: "manifest_mainline_common_audio-hal_tinyhal.xml",
     filename_from_src: true,
-    sub_dir: "vintf",
+    sub_dir: "vintf/manifest",
     vendor: true,
 }

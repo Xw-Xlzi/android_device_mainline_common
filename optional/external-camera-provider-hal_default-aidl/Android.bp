@@ -14,6 +14,6 @@ prebuilt_etc {
     name: "manifest_mainline_common_external-camera-provider-hal.xml",
     src: "manifest_mainline_common_external-camera-provider-hal.xml",
     filename_from_src: true,
-    sub_dir: "vintf",
+    sub_dir: "vintf/manifest",
     vendor: true,
 }
